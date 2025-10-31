@@ -1,0 +1,6 @@
+@document_manager_HostAddress = http://localhost:5123
+
+GET {{document_manager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
